@@ -1,0 +1,133 @@
+2026-11-26 19:35:07,044 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-26 19:39:52,781 - DEBUG - Command executed: adb pair 192.168.100.235:41279 192429
+2026-11-26 19:39:52,782 - INFO - Device paired successfully!
+2026-11-26 19:39:52,898 - DEBUG - Command executed: adb connect 192.168.100.235:37869
+2026-11-26 19:39:52,973 - DEBUG - Command executed: adb devices
+2026-11-26 19:39:52,974 - INFO - Device connected and ready!
+2026-11-26 19:39:56,173 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-26 19:39:58,446 - DEBUG - Command executed: adb devices
+2026-11-26 19:40:11,334 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-26 19:40:15,791 - DEBUG - Command executed: adb devices
+2026-11-26 19:40:22,198 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-26 19:40:25,905 - DEBUG - Command executed: adb disconnect
+2026-11-26 19:40:25,906 - INFO - disconnected everything
+2026-11-26 19:40:30,027 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-26 19:40:31,457 - DEBUG - Command executed: adb devices
+2026-11-26 19:40:36,563 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-26 19:40:38,510 - INFO - Exiting Hunter Framework. Goodbye!
+2026-11-27 12:14:24,471 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-27 12:35:08,578 - ERROR - Invalid IP address.
+2026-11-27 12:35:10,984 - INFO - 
+              .-=========-.
+            .'   .-----.   '.
+           /    /       \    \
+          |    |  o   o  |    |
+          |    |    ^    |    |
+          |    |  \___/  |    |
+           \    \_______/    /
+            '.    _____   .'
+              '-.|_|_|_|.-'
+
+       [94mHUNTER FRAMEWORK v2.0[0m
+        [93mRemote ADB Control Tool[0m
+             [91mModified by kevinsrm[0m
+
+2026-11-27 12:35:11,885 - INFO - Exiting Hunter Framework. Goodbye!
